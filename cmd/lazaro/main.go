@@ -5,7 +5,7 @@ import (
 	"os"
 	"os/signal"
 
-	"github.com/Josu04/lazaro/internal/cli"
+	"github.com/Josu04/Lazaro/internal/cli"
 )
 
 func main() {

@@ -9,11 +9,11 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/Josu04/lazaro/internal/config"
-	"github.com/Josu04/lazaro/internal/docker"
-	"github.com/Josu04/lazaro/internal/history"
-	"github.com/Josu04/lazaro/internal/ui"
-	"github.com/Josu04/lazaro/internal/verify"
+	"github.com/Josu04/Lazaro/internal/config"
+	"github.com/Josu04/Lazaro/internal/docker"
+	"github.com/Josu04/Lazaro/internal/history"
+	"github.com/Josu04/Lazaro/internal/ui"
+	"github.com/Josu04/Lazaro/internal/verify"
 )
 
 func (a *app) checkCmd() *cobra.Command {

@@ -8,7 +8,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/Josu04/lazaro/internal/verify"
+	"github.com/Josu04/Lazaro/internal/verify"
 )
 
 // Path is the history file that belongs to a config folder.

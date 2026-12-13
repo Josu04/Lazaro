@@ -14,8 +14,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Josu04/lazaro/internal/config"
-	"github.com/Josu04/lazaro/internal/docker"
+	"github.com/Josu04/Lazaro/internal/config"
+	"github.com/Josu04/Lazaro/internal/docker"
 )
 
 // Label marks every container created by lazaro, so «clean» can find them.

@@ -1,4 +1,4 @@
-module github.com/Josu04/lazaro
+module github.com/Josu04/Lazaro
 
 go 1.27.4
 

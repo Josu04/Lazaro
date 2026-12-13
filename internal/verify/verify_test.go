@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Josu04/lazaro/internal/config"
+	"github.com/Josu04/Lazaro/internal/config"
 )
 
 type fake struct {

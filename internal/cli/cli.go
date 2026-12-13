@@ -6,6 +6,7 @@ import (
 	"errors"
 	"fmt"
 	"os"
+	"runtime/debug"
 
 	"github.com/spf13/cobra"
 )
@@ -20,6 +21,10 @@ type app struct{ config string }
 
 // Execute runs the command line and returns the exit code.
 func Execute(ctx context.Context) int {
+	// «go install» does not run -ldflags, but it records the module version.
+	if info, ok := debug.ReadBuildInfo(); ok && Version == "dev" && info.Main.Version != "" {
+		Version = info.Main.Version
+	}
 	a := &app{}
 	root := &cobra.Command{
 		Use:           "lazaro",

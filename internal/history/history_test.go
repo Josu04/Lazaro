@@ -4,7 +4,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/Josu04/lazaro/internal/verify"
+	"github.com/Josu04/Lazaro/internal/verify"
 )
 
 func TestAppendAndRead(t *testing.T) {
