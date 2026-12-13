@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version-file: go.mod
+      - name: Formato
+        run: test -z "$(gofmt -l .)"
+      - run: go vet ./...
+      - run: go test -race ./...
+      - run: go build -o lazaro ./cmd/lazaro
+      - name: Demo de extremo a extremo
+        run: |
+          ./lazaro demo
+          cd lazaro-demo
+          expect() {
+            code=0
+            ../lazaro check "backups/$1" || code=$?
+            test "$code" -eq "$2"
+          }
+          expect bueno.dump 0
+          expect roto.dump 1
+          expect vacio.dump 1

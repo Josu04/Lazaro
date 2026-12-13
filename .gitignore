@@ -1,0 +1,5 @@
+/lazaro
+/lazaro.exe
+/lazaro-demo/
+.lazaro/
+*.dump
